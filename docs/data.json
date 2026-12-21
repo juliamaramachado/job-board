@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T17:34:54.123815+00:00",
-  "count": 18,
+  "generated_at": "2026-12-21T21:24:19.992035+00:00",
+  "count": 15,
   "jobs": [
     {
       "title": "Postdoctoral Fellow in Canine Behavior Genetics",
@@ -151,36 +151,6 @@
       "url": "https://www.animalbehaviorsociety.org/web/news.php?view=914&sort=",
       "date_posted": null,
       "id": 14
-    },
-    {
-      "title": "Director, Applied Behavior Research- Full Time, Remote Position",
-      "org": "",
-      "location": "",
-      "source": "Animal Behavior Society",
-      "category": "Jobs & Postdocs",
-      "url": "https://www.animalbehaviorsociety.org/web/news.php?view=913&sort=",
-      "date_posted": null,
-      "id": 15
-    },
-    {
-      "title": "Research Associate in Insect Vibrational Communication",
-      "org": "",
-      "location": "",
-      "source": "Animal Behavior Society",
-      "category": "Jobs & Postdocs",
-      "url": "https://www.animalbehaviorsociety.org/web/news.php?view=912&sort=",
-      "date_posted": null,
-      "id": 16
-    },
-    {
-      "title": "Assistant Professor of Avian Biology",
-      "org": "",
-      "location": "",
-      "source": "Animal Behavior Society",
-      "category": "Jobs & Postdocs",
-      "url": "https://www.animalbehaviorsociety.org/web/news.php?view=911&sort=",
-      "date_posted": null,
-      "id": 17
     }
   ]
 }
