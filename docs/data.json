@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-29T20:35:04.189718+00:00",
-  "count": 13,
+  "generated_at": "2026-12-30T23:48:21.162010+00:00",
+  "count": 14,
   "jobs": [
+    {
+      "title": "Mara Hyena Project lab manager",
+      "org": "",
+      "location": "",
+      "source": "Animal Behavior Society",
+      "category": "Jobs & Postdocs",
+      "url": "https://www.animalbehaviorsociety.org/web/news.php?view=932&sort=",
+      "date_posted": null,
+      "id": 0
+    },
     {
       "title": "MSc projects in behavioural ecology",
       "org": "",
@@ -10,7 +20,7 @@
       "category": "Grad Positions",
       "url": "https://www.animalbehaviorsociety.org/web/news.php?view=931&sort=",
       "date_posted": null,
-      "id": 0
+      "id": 1
     },
     {
       "title": "Postdoctoral Fellow in Canine Behavior Genetics",
@@ -20,7 +30,7 @@
       "category": "Jobs & Postdocs",
       "url": "https://www.animalbehaviorsociety.org/web/news.php?view=930&sort=",
       "date_posted": null,
-      "id": 1
+      "id": 2
     },
     {
       "title": "Animal Shelter Behavior Manager - Colorado",
@@ -30,7 +40,7 @@
       "category": "Jobs & Postdocs",
       "url": "https://www.animalbehaviorsociety.org/web/news.php?view=929&sort=",
       "date_posted": null,
-      "id": 2
+      "id": 3
     },
     {
       "title": "Manager, Behavior",
@@ -40,7 +50,7 @@
       "category": "Jobs & Postdocs",
       "url": "https://www.animalbehaviorsociety.org/web/news.php?view=928&sort=",
       "date_posted": null,
-      "id": 3
+      "id": 4
     },
     {
       "title": "Shrimp Welfare Phenotyping Scientist",
@@ -50,7 +60,7 @@
       "category": "Jobs & Postdocs",
       "url": "https://www.animalbehaviorsociety.org/web/news.php?view=927&sort=",
       "date_posted": null,
-      "id": 4
+      "id": 5
     },
     {
       "title": "Assistant or Associate Professor of Wildlife Care and Rehabilitation (Remote)",
@@ -60,7 +70,7 @@
       "category": "Jobs & Postdocs",
       "url": "https://www.animalbehaviorsociety.org/web/news.php?view=926&sort=",
       "date_posted": null,
-      "id": 5
+      "id": 6
     },
     {
       "title": "Assistant Professor Biology",
@@ -70,7 +80,7 @@
       "category": "Jobs & Postdocs",
       "url": "https://www.animalbehaviorsociety.org/web/news.php?view=925&sort=",
       "date_posted": null,
-      "id": 6
+      "id": 7
     },
     {
       "title": "Lab Manager - Tanner and Hemingway Labs at U. of Tennessee",
@@ -80,7 +90,7 @@
       "category": "Jobs & Postdocs",
       "url": "https://www.animalbehaviorsociety.org/web/news.php?view=924&sort=",
       "date_posted": null,
-      "id": 7
+      "id": 8
     },
     {
       "title": "Grad Positions in Urban Animal Cognition & Behavior",
@@ -90,7 +100,7 @@
       "category": "Grad Positions",
       "url": "https://www.animalbehaviorsociety.org/web/news.php?view=922&sort=",
       "date_posted": null,
-      "id": 8
+      "id": 9
     },
     {
       "title": "Grad Positions in Urban Animal Cognition & Behavior",
@@ -100,7 +110,7 @@
       "category": "Grad Positions",
       "url": "https://www.animalbehaviorsociety.org/web/news.php?view=921&sort=",
       "date_posted": null,
-      "id": 9
+      "id": 10
     },
     {
       "title": "LSU Assistant Professor in Behavioral Ecology",
@@ -110,7 +120,7 @@
       "category": "Jobs & Postdocs",
       "url": "https://www.animalbehaviorsociety.org/web/news.php?view=920&sort=",
       "date_posted": null,
-      "id": 10
+      "id": 11
     },
     {
       "title": "PhD positions: Integrative evolutionary biology of speciation",
@@ -120,7 +130,7 @@
       "category": "Grad Positions",
       "url": "https://www.animalbehaviorsociety.org/web/news.php?view=918&sort=",
       "date_posted": null,
-      "id": 11
+      "id": 12
     },
     {
       "title": "Assistant Professor, Psychology",
@@ -130,7 +140,7 @@
       "category": "Jobs & Postdocs",
       "url": "https://www.animalbehaviorsociety.org/web/news.php?view=917&sort=",
       "date_posted": null,
-      "id": 12
+      "id": 13
     }
   ]
 }
